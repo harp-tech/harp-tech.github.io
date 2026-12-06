@@ -12,7 +12,7 @@ Commands and events are streamed to the host computer over USB with a latency of
 <div class="landing-actions">
 <a class="landing-card" href="use/devices.md">
 <span class="landing-card-title"><i class="bi bi-box-seam"></i> Use</span>
-<span class="landing-card-text">Find a device and control it from Bonsai or Python.</span>
+<span class="landing-card-text">Find a device, launch its app with Regulator, or control it from Bonsai or Python.</span>
 </a>
 <a class="landing-card" href="build/toolkit.md">
 <span class="landing-card-title"><i class="bi bi-tools"></i> Build</span>
