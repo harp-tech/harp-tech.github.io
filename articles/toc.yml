@@ -1,4 +1,7 @@
+- name: Devices
 - href: ../use/devices.md
+- name: Registry
+  href: /whoami/
 - name: Bonsai interface
 - href: installation.md
 - href: operators.md
