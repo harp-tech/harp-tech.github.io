@@ -81,13 +81,14 @@
           "protocol/assets/**",
           "protocol/*.pdf",
           "images/**",
-          "workflows/**"
+          "workflows/**",
+          "draft-02/schema/*.json"
         ]
       },
       {
         "files": "schema/*.json",
         "src": "protocol",
-        "dest": "draft-02"
+        "dest": "draft-03"
       }
     ],
     "overwrite": [
