@@ -4,6 +4,8 @@
   href: ../protocol/BinaryProtocol-8bit.md
 - name: Synchronization clock
   href: ../protocol/SynchronizationClock.md
+- name: Time code
+  href: ../protocol/TimeCode.md
 - name: Device contract
 - name: Common registers
   href: ../protocol/Device.md
